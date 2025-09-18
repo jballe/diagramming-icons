@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 50.2 (55047) - http://www.bohemiancoding.com/sketch -->
+    <title>i-16x16-Bool</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="i-16x16-Bool" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="files_TrueFalse_TrueFalse_16x-(1)" fill-rule="nonzero">
+            <polygon id="canvas" fill="#F6F6F6" opacity="0" points="4.85722573e-16 0 16 0 16 16 0 16"></polygon>
+            <g id="iconBg" transform="translate(2.000000, 2.000000)" fill="#424242">
+                <path d="M11.112,4.558 L6.041,9.63 L4.064,7.653 L3.18,8.538 L6.041,11.398 L11.997,5.443 L11.112,4.558 Z M5.01,6.163 L5.894,5.278 L3.928,3.312 L5.894,1.346 L5.01,0.461 L3.044,2.428 L1.078,0.461 L0.194,1.346 L2.16,3.312 L0.194,5.278 L1.078,6.163 L3.044,4.196 L5.01,6.163 Z" id="Shape"></path>
+            </g>
+        </g>
+    </g>
+</svg>

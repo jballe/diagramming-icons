@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="507px" height="279px" viewBox="0 0 507 279" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.5 (67469) - http://www.bohemiancoding.com/sketch -->
+    <title>Artboard</title>
+    <desc>Created with Sketch.</desc>
+    <g id="Artboard" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <rect id="Rectangle-5-Copy-6" fill="#7F7D7F" fill-rule="nonzero" opacity="0.2" x="338" y="1" width="14" height="16"></rect>
+        <rect id="Rectangle-5-Copy-11" fill="#7F7D7F" fill-rule="nonzero" opacity="0.2" x="2" y="1" width="35" height="175"></rect>
+        <rect id="Rectangle-5-Copy-13" fill="#7F7D7F" fill-rule="nonzero" opacity="0.2" x="137" y="1" width="36" height="176"></rect>
+        <rect id="Rectangle-5-Copy-7" stroke="#E1B55C" fill-rule="nonzero" x="338.5" y="125.5" width="13" height="13"></rect>
+        <rect id="Rectangle-5-Copy-9" fill="#488E50" fill-rule="nonzero" opacity="0.2" x="338" y="70" width="14" height="16"></rect>
+        <rect id="Rectangle-5-Copy-10" fill="#488E50" fill-rule="nonzero" opacity="0.2" x="37" y="1" width="35" height="175"></rect>
+        <rect id="Rectangle-5-Copy-14" fill="#488E50" fill-rule="nonzero" opacity="0.2" x="174" y="1" width="35" height="175"></rect>
+        <rect id="Rectangle-5-Copy-8" fill="#0078D4" fill-rule="nonzero" opacity="0.2" x="338" y="221" width="14" height="16"></rect>
+        <rect id="Rectangle-5-Copy-12" fill="#0078D4" fill-rule="nonzero" opacity="0.2" x="208" y="1" width="35" height="175"></rect>
+        <path id="Line-4" d="M99,89.75 L83.5,89.75 L83,89.75 L83,88.75 L83.5,88.75 L99,88.75 L99,84.75 L108,89.25 L99,93.75 L99,89.75 Z" fill="#4A4A4A" fill-rule="nonzero"></path>
+        <path d="M259.5,63.5 L245.5,63.5" id="Line" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+        <text id="Over" font-family="SegoeUI-Bold, Segoe UI" font-size="10" font-weight="bold" fill="#3C3B3D">
+            <tspan x="355" y="13">OVER</tspan>
+        </text>
+        <text id="Range-by" font-family="SegoeUI-Bold, Segoe UI" font-size="10" font-weight="bold" fill="#3C3B3D">
+            <tspan x="355" y="137">RANGE BY </tspan>
+        </text>
+        <text id="Sort" font-family="SegoeUI-Bold, Segoe UI" font-size="10" font-weight="bold" fill="#3C3B3D">
+            <tspan x="355" y="82">SORT</tspan>
+        </text>
+        <text id="Windowing-column" font-family="SegoeUI-Bold, Segoe UI" font-size="10" font-weight="bold" fill="#3C3B3D">
+            <tspan x="355" y="233">WINDOWING COLUMN</tspan>
+        </text>
+        <text id="Column:-Type,-Name:" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="338" y="33">Column: Type, </tspan>
+            <tspan x="338" y="49">Name: Type</tspan>
+        </text>
+        <text id="Option:-Range-by-col" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="338" y="157">Option: Range by column value</tspan>
+        </text>
+        <text id="Column:-Sum," font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="338" y="104">Column: Sum,     </tspan>
+        </text>
+        <text id="Start-at:--10" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="338" y="177">Start at: -10</tspan>
+        </text>
+        <text id="End-at:-+50" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="338" y="197">End at: +50</tspan>
+        </text>
+        <text id="Column:-Avg-Expressi" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="338" y="258">Column: Avg</tspan>
+            <tspan x="338" y="274">Expression: Average(Sum)</tspan>
+        </text>
+        <path d="M2,26 L72,26" id="Line-2-Copy-5" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+        <path d="M138.1972,25.5 L240.79065,25.5" id="Line-2-Copy-8" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+        <path d="M2,51 L72,51" id="Line-2-Copy-6" stroke="#ACABA9" stroke-linecap="square" stroke-dasharray="3,3" fill-rule="nonzero"></path>
+        <path d="M137.229911,50.5 L239.770089,50.5" id="Line-2-Copy-9" stroke="#ACABA9" stroke-linecap="square" stroke-dasharray="3,3" fill-rule="nonzero"></path>
+        <path d="M137.229911,101.5 L239.770089,101.5" id="Line-2-Copy-13" stroke="#ACABA9" stroke-linecap="square" stroke-dasharray="3,3" fill-rule="nonzero"></path>
+        <path d="M137.229911,150.5 L239.770089,150.5" id="Line-2-Copy-17" stroke="#ACABA9" stroke-linecap="square" stroke-dasharray="3,3" fill-rule="nonzero"></path>
+        <path d="M2,77 L72,77" id="Line-2-Copy-7" stroke="#ACABA9" stroke-linecap="square" stroke-dasharray="3,3" fill-rule="nonzero"></path>
+        <path d="M2,101 L72,101" id="Line-2-Copy-11" stroke="#ACABA9" stroke-linecap="square" stroke-dasharray="3,3" fill-rule="nonzero"></path>
+        <path d="M2,151 L72,151" id="Line-2-Copy-15" stroke="#ACABA9" stroke-linecap="square" stroke-dasharray="3,3" fill-rule="nonzero"></path>
+        <path d="M2,126 L72,126" id="Line-2-Copy-12" stroke="#ACABA9" stroke-linecap="square" stroke-dasharray="3,3" fill-rule="nonzero"></path>
+        <path d="M2,176 L72,176" id="Line-2-Copy-16" stroke="#ACABA9" stroke-linecap="square" stroke-dasharray="3,3" fill-rule="nonzero"></path>
+        <path d="M137.229911,76.5 L239.770089,76.5" id="Line-2-Copy-10" stroke="#ACABA9" stroke-linecap="square" stroke-dasharray="3,3" fill-rule="nonzero"></path>
+        <path d="M137.229911,127.5 L239.770089,127.5" id="Line-2-Copy-14" stroke="#ACABA9" stroke-linecap="square" stroke-dasharray="3,3" fill-rule="nonzero"></path>
+        <path d="M137.229911,176.5 L239.770089,176.5" id="Line-2-Copy-18" stroke="#ACABA9" stroke-linecap="square" stroke-dasharray="3,3" fill-rule="nonzero"></path>
+        <path d="M36.5,1.66541353 L36.5,175.5" id="Line-3-Copy-6" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+        <path d="M173.5,1.65789474 L173.5,175.342105" id="Line-3-Copy-9" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+        <path d="M208.5,1.65789474 L208.5,175.342105" id="Line-3-Copy-10" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+        <text id="Type" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="7" y="19">Type</tspan>
+        </text>
+        <text id="Type-Copy" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="143" y="19">Type</tspan>
+        </text>
+        <text id="A-Copy-2" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="15.1298828" y="41">A</tspan>
+        </text>
+        <text id="A-Copy-5" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="151.129883" y="41">A</tspan>
+        </text>
+        <text id="Sum" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="43" y="19">Sum</tspan>
+        </text>
+        <text id="Sum-Copy" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="179" y="19">Sum</tspan>
+        </text>
+        <text id="Avg" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="216" y="19">Avg</tspan>
+        </text>
+        <text id="50" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="48.03125" y="41">50</tspan>
+        </text>
+        <text id="50-copy" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="185.03125" y="94">50</tspan>
+        </text>
+        <text id="30" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="219.03125" y="41">30</tspan>
+        </text>
+        <text id="A-Copy-3" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="15.1298828" y="118">A</tspan>
+        </text>
+        <text id="A-Copy-6" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="151.129883" y="68">A</tspan>
+        </text>
+        <text id="A-Copy-4" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="15.1298828" y="94">A</tspan>
+        </text>
+        <text id="A-Copy-7" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="151.129883" y="94">A</tspan>
+        </text>
+        <text id="B" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="16.0605469" y="144">B</tspan>
+        </text>
+        <text id="B-Copy-3" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="151.060547" y="144">B</tspan>
+        </text>
+        <text id="10" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="48.03125" y="118">10</tspan>
+        </text>
+        <text id="10" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="184.03125" y="42">10</tspan>
+        </text>
+        <text id="40" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="218.03125" y="68">40</tspan>
+        </text>
+        <text id="30" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="48.03125" y="94">30</tspan>
+        </text>
+        <text id="30" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="184.03125" y="68">30</tspan>
+        </text>
+        <text id="50" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="218.03125" y="94">50</tspan>
+        </text>
+        <text id="10" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="48.03125" y="144">10</tspan>
+        </text>
+        <text id="10-copy-2" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="184.03125" y="120">10</tspan>
+        </text>
+        <text id="20" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="218.03125" y="144">20</tspan>
+        </text>
+        <text id="B" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="16.0605469" y="68">B</tspan>
+        </text>
+        <text id="B-Copy-4" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="151.060547" y="118">B</tspan>
+        </text>
+        <text id="B" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="16.0605469" y="168">B</tspan>
+        </text>
+        <text id="B-Copy-5" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="151.060547" y="168">B</tspan>
+        </text>
+        <text id="20" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="48.03125" y="68">20</tspan>
+        </text>
+        <text id="20-copy" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="184.03125" y="144">20</tspan>
+        </text>
+        <text id="20" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="218.03125" y="118">20</tspan>
+        </text>
+        <text id="30" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="48.03125" y="168">30</tspan>
+        </text>
+        <text id="30-copy" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="184.03125" y="168">30</tspan>
+        </text>
+        <text id="25" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="218.03125" y="168">25</tspan>
+        </text>
+        <g id="i-20x20-Back" transform="translate(423.000000, 100.000000) scale(1, -1) rotate(90.000000) translate(-423.000000, -100.000000) translate(416.000000, 93.000000)" fill="#212121">
+            <polygon id="icon-close" transform="translate(7.261214, 7.000000) rotate(-90.000000) translate(-7.261214, -7.000000) " points="12.422429 6.5612145 11.9287953 7.05484819 7.6122429 2.73829579 7.6122429 12.6 6.91018609 12.6 6.91018609 2.73829579 2.59363369 7.05484819 2.1 6.5612145 7.2612145 1.4"></polygon>
+        </g>
+        <polyline id="Line-3" stroke="#E1B55C" stroke-linecap="square" fill-rule="nonzero" transform="translate(129.000000, 64.000000) scale(-1, 1) translate(-129.000000, -64.000000) " points="126 28 132 28 132 100 126 100"></polyline>
+        <text id="Current-column" font-family="SegoeUI, Segoe UI" font-size="10" font-weight="normal" line-spacing="11" fill="#4A4A4A">
+            <tspan x="258.208984" y="60.9160156">Current </tspan>
+            <tspan x="258.267578" y="71.9160156">column</tspan>
+        </text>
+    </g>
+</svg>

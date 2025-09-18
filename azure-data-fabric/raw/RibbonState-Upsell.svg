@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 51.3 (57544) - http://www.bohemiancoding.com/sketch -->
+    <title>RibbonState-Upsell</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <polygon id="path-1" points="0.0001 -0.0003 18 -0.0003 18 17.9986 0.0001 17.9986"></polygon>
+    </defs>
+    <g id="RibbonState-Upsell" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Icon" transform="translate(3.000000, 3.000000)">
+            <mask id="mask-2" fill="white">
+                <use xlink:href="#path-1"></use>
+            </mask>
+            <g id="Clip-2"></g>
+            <path d="M12.6001,2.1797 C11.3361,2.9117 9.9971,3.8687 8.7601,5.1077 C7.9691,5.8997 7.3321,6.6667 6.8191,7.3887 L3.6831,7.9677 L0.0001,11.6527 L3.2851,11.7557 L5.5971,9.4437 C4.7821,11.1347 4.7091,12.2547 4.7091,12.2547 L5.7431,13.2887 C5.7431,13.2887 6.9011,13.1787 8.6031,12.3547 L6.2431,14.7137 L6.3461,17.9987 L10.0301,14.3147 L10.6121,11.1637 C11.3401,10.6537 12.1091,10.0217 12.8921,9.2387 C14.1291,8.0007 15.0861,6.6627 15.8191,5.3987 C15.0111,5.2357 14.2701,4.8977 13.6841,4.3147 C13.1011,3.7287 12.7621,2.9877 12.6001,2.1797 M13.8191,1.5257 C13.9071,2.3177 14.1711,2.9537 14.6081,3.3897 C15.0431,3.8267 15.6801,4.0897 16.4741,4.1777 C17.6331,1.8327 18.0001,-0.0003 18.0001,-0.0003 C18.0001,-0.0003 16.1651,0.3657 13.8191,1.5257" id="Fill-1" fill="#6917AA" mask="url(#mask-2)"></path>
+        </g>
+    </g>
+</svg>

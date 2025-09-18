@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 51.3 (57544) - http://www.bohemiancoding.com/sketch -->
+    <title>E-Icons/Windows/i-20x20-CollapseAll</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <path d="M13.2347826,14 L10,11.195597 L6.76521739,14 L6,13.3293819 L10,9.79339543 L14,13.3293819 L13.2347826,14 Z M13.2347826,10.2066046 L10,7.40220152 L6.76521739,10.2066046 L6,9.53598645 L10,6 L14,9.53598645 L13.2347826,10.2066046 Z" id="path-1"></path>
+    </defs>
+    <g id="E-Icons/Windows/i-20x20-CollapseAll" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <mask id="mask-2" fill="white">
+            <use xlink:href="#path-1"></use>
+        </mask>
+        <use id="Mask" fill="#000000" xlink:href="#path-1"></use>
+        <g id="palette/Text-link1" mask="url(#mask-2)" fill="#000000">
+            <g id="Fill">
+                <polygon points="0 20 20 20 20 0 0 0"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

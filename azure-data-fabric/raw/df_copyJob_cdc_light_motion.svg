@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Keyshape -->
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="172" viewBox="0 0 288 172" fill="none">
+    <style>
+        @keyframes bbiujfb8k94296ka3o0lidio_o { 0% { opacity: 0; } 85.7143% { opacity: 0; animation-timing-function: cubic-bezier(0.33,0,0.1,1); } 92.8571% { opacity: 1; } 100% { opacity: 1; } }
+        @keyframes bbiujfb8k94296ka3o0lidio_da { 0% { stroke-dasharray: 1px 100px; } 85.7143% { stroke-dasharray: 1px 100px; animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 92.7857% { stroke-dasharray: 100px 100px; } 100% { stroke-dasharray: 100px 100px; } }
+        @keyframes a5pokgysd54zmueal71la8e8_o { 0% { opacity: 0; } 28.5714% { opacity: 0; animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 35.7143% { opacity: 1; } 100% { opacity: 1; } }
+        @keyframes a5pokgysd54zmueal71la8e8_s { 0% { stroke: #8c8279; } 32.1429% { stroke: #8c8279; animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 35.7143% { stroke: #3d7deb; animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 39.2857% { stroke: #8c8279; } 60.7143% { stroke: #8c8279; animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 64.2857% { stroke: #ff9766; animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 67.8571% { stroke: #8c8279; } 89.2857% { stroke: #8c8279; animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 92.8571% { stroke: #f6465a; animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 96.4286% { stroke: #8c8279; } 100% { stroke: #8c8279; } }
+        @keyframes a5pokgysd54zmueal71la8e8_sw { 0% { stroke-width: 1px; } 32.1429% { stroke-width: 1px; animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 35.7143% { stroke-width: 4px; animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 39.2857% { stroke-width: 1px; } 60.7143% { stroke-width: 1px; animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 64.2857% { stroke-width: 4px; animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 67.8571% { stroke-width: 1px; } 89.2857% { stroke-width: 1px; animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 92.8571% { stroke-width: 4px; animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 96.4286% { stroke-width: 1px; } 100% { stroke-width: 1px; } }
+        @keyframes a5pokgysd54zmueal71la8e8_do { 0% { stroke-dashoffset: 0px; } 32.1429% { stroke-dashoffset: 0px; animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 100% { stroke-dashoffset: 70px; } }
+        @keyframes zze9v2hori4swo76m6oapmj1_o { 0% { opacity: 0; } 53.5714% { opacity: 0; animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 60.7143% { opacity: 1; } 100% { opacity: 1; } }
+        @keyframes zze9v2hori4swo76m6oapmj1_da { 0% { stroke-dasharray: 1px 100px; } 53.5714% { stroke-dasharray: 1px 100px; animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 60.7143% { stroke-dasharray: 100px 100px; } 100% { stroke-dasharray: 100px 100px; } }
+        @keyframes in1f7w73a18bm1rs8l0mxy4s_o { 0% { opacity: 0; } 25% { opacity: 0; animation-timing-function: cubic-bezier(0,0,0,1); } 32.1429% { opacity: 1; } 100% { opacity: 1; } }
+        @keyframes in1f7w73a18bm1rs8l0mxy4s_da { 0% { stroke-dasharray: 1px 100px; } 25% { stroke-dasharray: 1px 100px; animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 32.1429% { stroke-dasharray: 100px 100px; } 100% { stroke-dasharray: 100px 100px; } }
+        @keyframes vfvcrjb21cjre3b0t1va7679_t { 0% { transform: translate(203px,50px); } 96.4285% { transform: translate(203px,50px); } 100% { transform: translate(203px,60px); } }
+        @keyframes vfvcrjb21cjre3b0t1va7679_o { 0% { opacity: 0; } 10.7143% { opacity: 0; animation-timing-function: cubic-bezier(0.33,0,0.1,1); } 17.8571% { opacity: 1; } 100% { opacity: 1; } }
+        @keyframes yj313bik044zjx2yzxzr5f2t_t { 0% { transform: translate(-196px,-20px); } 96.4285% { transform: translate(-196px,-20px); } 100% { transform: translate(-189px,-20px); } }
+        @keyframes yj313bik044zjx2yzxzr5f2t_o { 0% { opacity: 1; } 96.4286% { opacity: 1; } 100% { opacity: 0; } }
+        @keyframes yj313bik044zjx2yzxzr5f2t_f { 0% { fill: url(#dwa82ymk4jm7pjg3x7sa9gma); animation-timing-function: steps(1); } 89.2857% { fill: url(#dwa82ymk4jm7pjg3x7sa9gma); animation-timing-function: steps(1); } 96.4286% { fill: url(#xqiek5u9j39tyzoou5rbszss); animation-timing-function: steps(1); } 100% { fill: url(#xqiek5u9j39tyzoou5rbszss); animation-timing-function: steps(1); } }
+        @keyframes q00bu88p93dwtey9xn0f43cs_o { 0% { opacity: 0; } 32.1429% { opacity: 0; animation-timing-function: cubic-bezier(0.1,0.9,0.2,1); } 39.2857% { opacity: 1; animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 42.8571% { opacity: 0; } 60.7143% { opacity: 0; animation-timing-function: cubic-bezier(0.1,0.9,0.2,1); } 67.8571% { opacity: 1; animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 71.4286% { opacity: 0; } 100% { opacity: 0; } }
+        @keyframes t2ry2y8rj7bcap1qfdq0k22a_t { 0% { transform: translate(0px,30px); } 96.4285% { transform: translate(0px,30px); } 100% { transform: translate(7px,30px); } }
+        @keyframes t2ry2y8rj7bcap1qfdq0k22a_o { 0% { opacity: 1; } 96.4286% { opacity: 1; } 100% { opacity: 0; } }
+        @keyframes xyuxg6ut1noilc8jopx8ywzx_o { 0% { opacity: 0; } 32.1429% { opacity: 0; animation-timing-function: cubic-bezier(0.1,0.9,0.2,1); } 39.2857% { opacity: 1; } 100% { opacity: 1; } }
+        @keyframes xyuxg6ut1noilc8jopx8ywzx_f { 0% { fill: url(#cpis3r4vmxngj14i6f6fsd5m); animation-timing-function: steps(1); } 64.2857% { fill: url(#cpis3r4vmxngj14i6f6fsd5m); animation-timing-function: steps(1); } 67.8571% { fill: url(#p7qtultdtlopb2rfkzyd58bb); animation-timing-function: steps(1); } 92.8571% { fill: url(#p7qtultdtlopb2rfkzyd58bb); animation-timing-function: steps(1); } 100% { fill: url(#p7qtultdtlopb2rfkzyd58bb); animation-timing-function: steps(1); } }
+        @keyframes hl0w3iatjyhtx2o8mrcvz0k3_t { 0% { transform: translate(-196px,-33px); } 32.1428% { transform: translate(-196px,-33px); animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 39.2857% { transform: translate(-196px,-50px); } 100% { transform: translate(-196px,-50px); } }
+        @keyframes mv9kyiyujy7oyzfgwgyacfte_t { 0% { transform: translate(24px,29px); } 32.1428% { transform: translate(24px,29px); animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 39.2857% { transform: translate(24px,12px); } 100% { transform: translate(24px,12px); } }
+        @keyframes v1iai0xmx1o15hyidj8h39dr_t { 0% { transform: translate(129px,84px); } 96.4285% { transform: translate(129px,84px); } 100% { transform: translate(129px,94px); } }
+        @keyframes qps8sahqgz5ez3a4hjx8bh0w_t { 0% { transform: scale(1.5,1.5) translate(-24px,-34px); animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 7.1428% { transform: scale(1,1) translate(-24px,-34px); } 100% { transform: scale(1,1) translate(-24px,-34px); } }
+        @keyframes qps8sahqgz5ez3a4hjx8bh0w_o { 0% { opacity: 0; animation-timing-function: cubic-bezier(0.33,0,0.1,1); } 7.1429% { opacity: 1; } 100% { opacity: 1; } }
+        @keyframes y8rlo1vnbe2mg138j3y96vrd_t { 0% { transform: translate(-196px,-20px); } 96.4285% { transform: translate(-196px,-20px); animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 100% { transform: translate(-189px,-20px); } }
+        @keyframes y8rlo1vnbe2mg138j3y96vrd_o { 0% { opacity: 1; } 96.4286% { opacity: 1; animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 100% { opacity: 0; } }
+        @keyframes y8rlo1vnbe2mg138j3y96vrd_f { 0% { fill: url(#dwa82ymk4jm7pjg3x7sa9gma); animation-timing-function: steps(1); } 85.7143% { fill: url(#dwa82ymk4jm7pjg3x7sa9gma); animation-timing-function: steps(1); } 89.2857% { fill: url(#xqiek5u9j39tyzoou5rbszss); animation-timing-function: steps(1); } 100% { fill: url(#xqiek5u9j39tyzoou5rbszss); animation-timing-function: steps(1); } }
+        @keyframes j5g2wkk3u49s8injfjdkgy47_t { 0% { transform: translate(0px,30px); } 96.4285% { transform: translate(0px,30px); animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 100% { transform: translate(7px,30px); } }
+        @keyframes j5g2wkk3u49s8injfjdkgy47_o { 0% { opacity: 1; } 96.4286% { opacity: 1; animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 100% { opacity: 0; } }
+        @keyframes oyn5fsdrhjegt27v85p27kw2_f { 0% { fill: url(#gql7shudi1oa4q6e5gbneow2); animation-timing-function: steps(1); } 92.8571% { fill: url(#gql7shudi1oa4q6e5gbneow2); animation-timing-function: steps(1); } 100% { fill: url(#gql7shudi1oa4q6e5gbneow2); animation-timing-function: steps(1); } }
+        @keyframes t5uw3vzm6awqhbyjkqhjxtm8_o { 0% { opacity: 0; } 25% { opacity: 0; animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 32.1429% { opacity: 1; } 100% { opacity: 1; } }
+        @keyframes t5uw3vzm6awqhbyjkqhjxtm8_f { 0% { fill: url(#uke2t5gut8sq0byn6yrb9gst); animation-timing-function: steps(1); } 53.5714% { fill: url(#uke2t5gut8sq0byn6yrb9gst); animation-timing-function: steps(1); } 60.7143% { fill: url(#f81k6wz8hwg3onb0ntwaqjbu); animation-timing-function: steps(1); } 85.7143% { fill: url(#f81k6wz8hwg3onb0ntwaqjbu); animation-timing-function: steps(1); } 100% { fill: url(#f81k6wz8hwg3onb0ntwaqjbu); animation-timing-function: steps(1); } }
+        @keyframes axpns1vfrh9t6urftwjkd7oi_t { 0% { transform: translate(0px,17px); } 25% { transform: translate(0px,17px); animation-timing-function: cubic-bezier(0.33,0,0.67,1); } 32.1428% { transform: translate(0px,0px); } 100% { transform: translate(0px,0px); } }
+        @keyframes fajwxbqy52a12ggrnuougwhc_t { 0% { transform: translate(55px,88px) rotate(-68deg) translate(-48px,-88px); } 50% { transform: translate(55px,88px) rotate(-68deg) translate(-48px,-88px); animation-timing-function: cubic-bezier(0.8,0,0.2,1); } 57.1428% { transform: translate(55px,88px) rotate(0deg) translate(-48px,-88px); } 100% { transform: translate(55px,88px) rotate(0deg) translate(-48px,-88px); } }
+        @keyframes fajwxbqy52a12ggrnuougwhc_o { 0% { opacity: 0; } 50% { opacity: 0; animation-timing-function: cubic-bezier(0.33,0,0.1,1); } 57.1429% { opacity: 1; } 100% { opacity: 1; } }
+        @keyframes bjx6nd74278li1bov9iclwxh_t { 0% { transform: translate(56px,127px) scale(2,2) translate(-49px,-127px); } 78.5714% { transform: translate(56px,127px) scale(2,2) translate(-49px,-127px); animation-timing-function: cubic-bezier(1,0,1,1); } 85.6428% { transform: translate(56px,127px) scale(1,1) translate(-49px,-127px); } 100% { transform: translate(56px,127px) scale(1,1) translate(-49px,-127px); } }
+        @keyframes bjx6nd74278li1bov9iclwxh_o { 0% { opacity: 0; } 78.5714% { opacity: 0; animation-timing-function: cubic-bezier(0.8,0,0.78,1); } 85.7143% { opacity: 1; } 100% { opacity: 1; } }
+        @keyframes ras8mwa3god7igtl3k8rsfet_t { 0% { transform: translate(30px,48px) scaleY(0.99952) translate(-47px,-49px); } 17.8571% { transform: translate(30px,48px) scaleY(0.99952) translate(-47px,-49px); } 25% { transform: translate(55px,49px) scaleY(0.99952) translate(-47px,-49px); } 100% { transform: translate(55px,49px) scaleY(0.99952) translate(-47px,-49px); } }
+        @keyframes ras8mwa3god7igtl3k8rsfet_o { 0% { opacity: 0; } 17.8571% { opacity: 0; animation-timing-function: cubic-bezier(0.8,0,0.78,1); } 25% { opacity: 1; } 100% { opacity: 1; } }
+    </style>
+    <path id="bbiujfb8k94296ka3o0lidio" d="M68,126.5L76,126.5C80.4183,126.5,84,122.918,84,118.5L84,111.5C84,107.082,87.5817,103.5,92,103.5L105,103.5" stroke="#f6465a" stroke-linecap="round" stroke-linejoin="round" opacity="0" stroke-dasharray="1 100" transform="translate(92,113) translate(-91,-113)" style="animation: 2.8s linear infinite both bbiujfb8k94296ka3o0lidio_o, 2.8s linear infinite both bbiujfb8k94296ka3o0lidio_da;"/>
+    <path id="a5pokgysd54zmueal71la8e8" d="M210.093,87.5L160,87.5" stroke="#8c8279" opacity="0" stroke-dasharray="3 4" stroke-dashoffset="0" fill="none" stroke-linecap="round" stroke-width="1" transform="translate(112.25,89.5) translate(-119.25,-87.5)" style="animation: 2.8s linear infinite both a5pokgysd54zmueal71la8e8_o, 2.8s linear infinite both a5pokgysd54zmueal71la8e8_s, 2.8s linear infinite both a5pokgysd54zmueal71la8e8_sw, 2.8s linear infinite both a5pokgysd54zmueal71la8e8_do;"/>
+    <path id="zze9v2hori4swo76m6oapmj1" d="M131.5,87.5L172,87.5" stroke="#ff9766" opacity="0" stroke-dasharray="1 100" stroke-dashoffset="0" fill="none" stroke-linecap="round" transform="translate(52.25,89.5) translate(-119.25,-87.5)" style="animation: 2.8s linear infinite both zze9v2hori4swo76m6oapmj1_o, 2.8s linear infinite both zze9v2hori4swo76m6oapmj1_da;"/>
+    <path id="in1f7w73a18bm1rs8l0mxy4s" d="M70.3436,48.5L74.2017,48.5L76,48.5C76.8527,48.5,77.6743,48.6334,78.445,48.8805C81.6674,49.9137,84,52.9344,84,56.5L84,67.5C84,69.4617,84.7061,71.2585,85.878,72.6501C87.3455,74.3928,89.5434,75.5,92,75.5L105.076,75.5" stroke="#3d7deb" stroke-linecap="round" stroke-linejoin="round" opacity="0" stroke-dasharray="1 100" transform="translate(91,62) translate(-91,-62)" style="animation: 2.8s linear infinite both in1f7w73a18bm1rs8l0mxy4s_o, 2.8s linear infinite both in1f7w73a18bm1rs8l0mxy4s_da;"/>
+    <g id="vfvcrjb21cjre3b0t1va7679" opacity="0" transform="translate(227,84) translate(-24,-34)" style="animation: 2.8s linear infinite both vfvcrjb21cjre3b0t1va7679_t, 2.8s linear infinite both vfvcrjb21cjre3b0t1va7679_o;">
+        <path d="M244,62C244,55.3726,233.255,50,220,50C206.745,50,196,55.3726,196,62C196,66.0205,196,71.9795,196,76C196,82.6274,206.745,88,220,88C233.255,88,244,82.6274,244,76C244,71.9795,244,66.0205,244,62Z" fill="url(#dwa82ymk4jm7pjg3x7sa9gma)" opacity="1" transform="translate(24,49) translate(-220,-69)" style="animation: 2.8s linear infinite both yj313bik044zjx2yzxzr5f2t_t, 2.8s linear infinite both yj313bik044zjx2yzxzr5f2t_o, 2.8s linear infinite both yj313bik044zjx2yzxzr5f2t_f;"/>
+        <ellipse rx="24" ry="12" fill="url(#vfr83prytcw0mj5orezfflc4)" transform="translate(24,42)"/>
+        <path d="M244,92C244,85.3726,233.255,80,220,80C206.745,80,196,85.3726,196,92C196,96.0205,196,101.98,196,106C196,112.627,206.745,118,220,118C233.255,118,244,112.627,244,106C244,101.98,244,96.0205,244,92Z" fill="url(#qc53t021jbryzuj8noxp2bec)" display="none" transform="translate(24,49) translate(-220,-99)"/>
+        <path d="M48,12C48,5.37258,37.2548,0,24,0C10.7452,0,0,5.37258,0,12C0,16.0205,0,23.9795,0,28C0,34.6274,10.7452,40,24,40C27.0353,40,29.9391,39.7183,32.6123,39.2042C41.6126,37.4735,48,33.1097,48,28C48,23.9795,48,16.0205,48,12Z" fill="url(#p7qtultdtlopb2rfkzyd58bb)" opacity="0" display="none" transform="translate(24,34) translate(-24,-20)" style="animation: 2.8s linear infinite both q00bu88p93dwtey9xn0f43cs_o;"/>
+        <path d="M48,12C48,5.37258,37.2548,0,24,0C10.7452,0,0,5.37258,0,12C0,16.0205,0,21.9795,0,26C0,32.6274,10.7452,38,24,38C37.2548,38,48,32.6274,48,26C48,21.9795,48,16.0205,48,12Z" fill="url(#re1f4197caw7xmn70abpv0yq)" opacity="1" transform="translate(24,49) translate(-24,-19)" style="animation: 2.8s linear infinite both t2ry2y8rj7bcap1qfdq0k22a_t, 2.8s linear infinite both t2ry2y8rj7bcap1qfdq0k22a_o;"/>
+        <path d="M48,12C48,5.37258,37.2548,0,24,0C10.7452,0,0,5.37258,0,12C0,16.0205,0,23.9795,0,28C0,34.6274,10.7452,40,24,40C27.0353,40,29.9391,39.7183,32.6123,39.2042C41.6126,37.4735,48,33.1097,48,28C48,23.9795,48,16.0205,48,12Z" fill="url(#cpis3r4vmxngj14i6f6fsd5m)" opacity="0" transform="translate(24,34) translate(-24,-20)" style="animation: 2.8s linear infinite both xyuxg6ut1noilc8jopx8ywzx_o, 2.8s linear infinite both xyuxg6ut1noilc8jopx8ywzx_f;"/>
+        <path d="M244,62C244,55.3726,233.255,50,220,50C206.745,50,196,55.3726,196,62C196,66.0205,196,71.9795,196,76C196,82.6274,206.745,88,220,88C233.255,88,244,82.6274,244,76C244,71.9795,244,66.0205,244,62Z" fill="url(#saf8p7x4yk88i6iffroj3k42)" transform="translate(24,36) translate(-220,-69)" style="animation: 2.8s linear infinite both hl0w3iatjyhtx2o8mrcvz0k3_t;"/>
+        <ellipse rx="24" ry="12" fill="url(#vfr83prytcw0mj5orezfflc4)" transform="translate(24,29)" style="animation: 2.8s linear infinite both mv9kyiyujy7oyzfgwgyacfte_t;"/>
+    </g>
+    <g style="animation: 2.8s linear infinite both v1iai0xmx1o15hyidj8h39dr_t;">
+        <g opacity="0" transform="translate(129,84) scale(1.5,1.5) translate(-24,-34)" style="animation: 2.8s linear infinite both qps8sahqgz5ez3a4hjx8bh0w_t, 2.8s linear infinite both qps8sahqgz5ez3a4hjx8bh0w_o;">
+            <path d="M244,62C244,55.3726,233.255,50,220,50C206.745,50,196,55.3726,196,62C196,66.0205,196,71.9795,196,76C196,82.6274,206.745,88,220,88C233.255,88,244,82.6274,244,76C244,71.9795,244,66.0205,244,62Z" fill="url(#dwa82ymk4jm7pjg3x7sa9gma)" opacity="1" transform="translate(24,49) translate(-220,-69)" style="animation: 2.8s linear infinite both y8rlo1vnbe2mg138j3y96vrd_t, 2.8s linear infinite both y8rlo1vnbe2mg138j3y96vrd_o, 2.8s linear infinite both y8rlo1vnbe2mg138j3y96vrd_f;"/>
+            <path d="M48,12C48,5.37258,37.2548,0,24,0C10.7452,0,0,5.37258,0,12C0,16.0205,0,21.9795,0,26C0,32.6274,10.7452,38,24,38C37.2548,38,48,32.6274,48,26C48,21.9795,48,16.0205,48,12Z" fill="url(#re1f4197caw7xmn70abpv0yq)" opacity="1" transform="translate(24,49) translate(-24,-19)" style="animation: 2.8s linear infinite both j5g2wkk3u49s8injfjdkgy47_t, 2.8s linear infinite both j5g2wkk3u49s8injfjdkgy47_o;"/>
+            <path id="oyn5fsdrhjegt27v85p27kw2" d="M153,92C153,85.3726,142.255,80,129,80C115.745,80,105,85.3726,105,92C105,96.0205,105,101.98,105,106C105,112.627,115.745,118,129,118C142.255,118,153,112.627,153,106C153,101.98,153,96.0205,153,92Z" fill="url(#gql7shudi1oa4q6e5gbneow2)" opacity="1" display="none" transform="translate(24,49) translate(-129,-99)" style="animation: 2.8s linear infinite both oyn5fsdrhjegt27v85p27kw2_f;"/>
+            <path id="t5uw3vzm6awqhbyjkqhjxtm8" d="M153,76C153,69.3726,142.255,64,129,64C115.745,64,105,69.3726,105,76C105,80.0205,105,87.9795,105,92C105,98.6274,115.745,104,129,104C142.255,104,153,98.6274,153,92C153,87.9795,153,80.0205,153,76Z" fill="url(#uke2t5gut8sq0byn6yrb9gst)" opacity="0" transform="translate(24,34) translate(-129,-84)" style="animation: 2.8s linear infinite both t5uw3vzm6awqhbyjkqhjxtm8_o, 2.8s linear infinite both t5uw3vzm6awqhbyjkqhjxtm8_f;"/>
+            <g id="axpns1vfrh9t6urftwjkd7oi" opacity="1" transform="translate(24,36) translate(-24,-19)" style="animation: 2.8s linear infinite both axpns1vfrh9t6urftwjkd7oi_t;">
+                <path d="M153,62C153,55.3726,142.255,50,129,50C115.745,50,105,55.3726,105,62C105,66.0205,105,71.9795,105,76C105,82.6274,115.745,88,129,88C142.255,88,153,82.6274,153,76C153,71.9795,153,66.0205,153,62Z" fill="url(#y9ntim6rwb3h04cf9iloswc6)" transform="translate(24,19) translate(-129,-69)"/>
+                <ellipse rx="24" ry="12" fill="url(#vfr83prytcw0mj5orezfflc4)" transform="translate(24,12)"/>
+            </g>
+        </g>
+    </g>
+    <g id="fajwxbqy52a12ggrnuougwhc" filter="url(#wipm8ytvke9lv2npst7ujfya)" opacity="0" transform="translate(55,88) rotate(-68) translate(-48,-88)" style="animation: 2.8s linear infinite both fajwxbqy52a12ggrnuougwhc_t, 2.8s linear infinite both fajwxbqy52a12ggrnuougwhc_o;">
+        <ellipse fill="url(#n3pmqp693dr68rdtwzhrkkgs)" rx="15" ry="15" transform="translate(48,88)"/>
+        <g filter="url(#anduq30z8bci0neugrjhusfg)" transform="translate(48.0005,88) translate(-48.0005,-88)">
+            <path d="M54,80C55.0356,80,55.8879,80.7873,55.9902,81.7959L56,82L56,86L55.9912,86.1982C55.9457,86.6558,55.742,87.086,55.4141,87.4141C55.0392,87.7888,54.531,87.9998,54.001,88L50,88L49.7959,87.9893C48.7874,87.8869,48.0001,87.0355,48,86C48.0001,85.1882,48.4846,84.4902,49.1797,84.1768C48.8071,84.0621,48.4115,84,48.001,84C45.7918,84,44.001,85.7909,44.001,88C44.001,90.2091,45.7918,92,48.001,92C48.9079,92,49.7392,91.7006,50.4092,91.1943C51.2904,90.5283,52.5449,90.7028,53.2109,91.584C53.8767,92.4651,53.7022,93.7188,52.8213,94.3848C51.4808,95.3979,49.8083,96,48.001,96C43.5827,96,40.001,92.4183,40.001,88C40.001,83.5817,43.5827,80,48.001,80C49.5315,80,50.9623,80.4314,52.1777,81.1768C52.4918,80.4832,53.1891,80,54,80Z" fill="white" transform="translate(48.0005,88) translate(-48.0005,-88)"/>
+        </g>
+    </g>
+    <g id="bjx6nd74278li1bov9iclwxh" filter="url(#fzmxjdutz0w2n1k18fn31mhd)" opacity="0" transform="translate(56,127) scale(2,2) translate(-49,-127)" style="animation: 2.8s linear infinite both bjx6nd74278li1bov9iclwxh_t, 2.8s linear infinite both bjx6nd74278li1bov9iclwxh_o;">
+        <ellipse fill="url(#aoxvt0j206oq5cfkzlnkvia0)" rx="15" ry="15" transform="translate(49,127)"/>
+        <g filter="url(#abynlk27r365zej74gl4v8g7)" transform="translate(48.9999,126.999) translate(-48.9999,-126.999)">
+            <path d="M52.359,120.989C53.0912,120.257,54.2783,120.257,55.0104,120.989C55.7426,121.721,55.7426,122.909,55.0104,123.642L51.6519,127L55.0104,130.359C55.7425,131.091,55.7424,132.278,55.0104,133.01C54.2782,133.742,53.0912,133.742,52.359,133.01L49.0005,129.651L45.6408,133.01C44.9086,133.742,43.7217,133.742,42.9895,133.01C42.2575,132.278,42.2573,131.091,42.9895,130.359L46.348,127L42.9895,123.642C42.2572,122.909,42.2572,121.721,42.9895,120.989C43.7216,120.257,44.9087,120.257,45.6408,120.989L49.0005,124.349L52.359,120.989Z" fill="white" transform="translate(48.9999,126.999) translate(-48.9999,-126.999)"/>
+        </g>
+    </g>
+    <g id="ras8mwa3god7igtl3k8rsfet" filter="url(#euk1y2foyaxf13b63hs2k4y8)" opacity="0" transform="translate(30,48) scale(1,0.99952) translate(-47,-49)" style="animation: 2.8s linear infinite both ras8mwa3god7igtl3k8rsfet_t, 2.8s linear infinite both ras8mwa3god7igtl3k8rsfet_o;">
+        <ellipse rx="15" ry="15" fill="url(#l7s1l39zmv12pi9dxkytjwee)" transform="translate(47,49)"/>
+        <g filter="url(#vgw0tvytcfgml5r8qsnv8lm1)" opacity="1" transform="translate(47.0001,48.8749) translate(-47.0001,-48.8749)">
+            <path d="M46.5859,42.5857C47.3182,41.8536,48.4772,41.8073,49.2627,42.448L49.4141,42.5857L54.4141,47.5857L54.5488,47.7351C54.8447,48.0973,55.006,48.5542,55,49.0261C54.9939,49.4977,54.8213,49.95,54.5166,50.3044L54.3779,50.4499L49.3779,55.1999L49.2217,55.3337C48.42,55.9538,47.2629,55.8783,46.5498,55.1277C45.7894,54.327,45.8217,53.0612,46.6221,52.3005L47.9912,50.9997L41,50.9997C39.8954,50.9997,39,50.1043,39,48.9997C39.0002,47.8953,39.8955,46.9997,41,46.9997L48.1719,46.9997L46.5859,45.4138L46.4482,45.2624C45.8076,44.4769,45.8537,43.3179,46.5859,42.5857Z" fill="white" transform="translate(47.0001,48.8749) translate(-47.0001,-48.8749)"/>
+        </g>
+    </g>
+    <defs>
+        <filter id="rhspk3w2z25xvw1pajw8hxyj" x="162" y="20" width="112" height="136" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+            <feOffset dx="-2" dy="6"/>
+            <feGaussianBlur stdDeviation="10"/>
+            <feComposite in2="hardAlpha" operator="out"/>
+            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.12 0"/>
+            <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_377_154863"/>
+            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+            <feOffset dx="-2" dy="4"/>
+            <feGaussianBlur stdDeviation="3"/>
+            <feComposite in2="hardAlpha" operator="out"/>
+            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.06 0"/>
+            <feBlend mode="normal" in2="effect1_dropShadow_377_154863" result="effect2_dropShadow_377_154863"/>
+            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+            <feOffset dx="6" dy="-6"/>
+            <feGaussianBlur stdDeviation="6"/>
+            <feComposite in2="hardAlpha" operator="out"/>
+            <feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.85 0"/>
+            <feBlend mode="normal" in2="effect2_dropShadow_377_154863" result="effect3_dropShadow_377_154863"/>
+            <feBlend mode="normal" in="SourceGraphic" in2="effect3_dropShadow_377_154863" result="shape"/>
+            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+            <feOffset dx="-2" dy="6"/>
+            <feGaussianBlur stdDeviation="6"/>
+            <feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.12 0"/>
+            <feBlend mode="normal" in2="shape" result="effect4_innerShadow_377_154863"/>
+            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+            <feOffset dx="-2" dy="4"/>
+            <feGaussianBlur stdDeviation="4"/>
+            <feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.06 0"/>
+            <feBlend mode="normal" in2="effect4_innerShadow_377_154863" result="effect5_innerShadow_377_154863"/>
+            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+            <feOffset dx="5" dy="-5"/>
+            <feGaussianBlur stdDeviation="6"/>
+            <feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+            <feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.9 0"/>
+            <feBlend mode="normal" in2="effect5_innerShadow_377_154863" result="effect6_innerShadow_377_154863"/>
+            <feGaussianBlur stdDeviation="0.1875" result="effect7_foregroundBlur_377_154863"/>
+        </filter>
+        <filter id="wipm8ytvke9lv2npst7ujfya" x="24" y="72" width="42" height="42" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+            <feOffset dx="-3" dy="5"/>
+            <feGaussianBlur stdDeviation="3"/>
+            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.12 0"/>
+            <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_377_154863"/>
+            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+            <feOffset dx="-1" dy="2"/>
+            <feGaussianBlur stdDeviation="1.5"/>
+            <feComposite in2="hardAlpha" operator="out"/>
+            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.08 0"/>
+            <feBlend mode="normal" in2="effect1_dropShadow_377_154863" result="effect2_dropShadow_377_154863"/>
+            <feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_377_154863" result="shape"/>
+        </filter>
+        <filter id="anduq30z8bci0neugrjhusfg" x="34.001" y="78" width="23.999" height="24" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+            <feOffset dx="-2" dy="2"/>
+            <feGaussianBlur stdDeviation="2"/>
+            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.12 0"/>
+            <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_377_154863"/>
+            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+            <feOffset dx="-1" dy="1"/>
+            <feGaussianBlur stdDeviation="1"/>
+            <feComposite in2="hardAlpha" operator="out"/>
+            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.08 0"/>
+            <feBlend mode="normal" in2="effect1_dropShadow_377_154863" result="effect2_dropShadow_377_154863"/>
+            <feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_377_154863" result="shape"/>
+        </filter>
+        <filter id="fzmxjdutz0w2n1k18fn31mhd" x="25" y="111" width="42" height="42" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+            <feOffset dx="-3" dy="5"/>
+            <feGaussianBlur stdDeviation="3"/>
+            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.12 0"/>
+            <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_377_154863"/>
+            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+            <feOffset dx="-1" dy="2"/>
+            <feGaussianBlur stdDeviation="1.5"/>
+            <feComposite in2="hardAlpha" operator="out"/>
+            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.08 0"/>
+            <feBlend mode="normal" in2="effect1_dropShadow_377_154863" result="effect2_dropShadow_377_154863"/>
+            <feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_377_154863" result="shape"/>
+        </filter>
+        <filter id="abynlk27r365zej74gl4v8g7" x="36.4404" y="118.44" width="21.1191" height="21.1189" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+            <feOffset dx="-2" dy="2"/>
+            <feGaussianBlur stdDeviation="2"/>
+            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.12 0"/>
+            <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_377_154863"/>
+            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+            <feOffset dx="-1" dy="1"/>
+            <feGaussianBlur stdDeviation="1"/>
+            <feComposite in2="hardAlpha" operator="out"/>
+            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.08 0"/>
+            <feBlend mode="normal" in2="effect1_dropShadow_377_154863" result="effect2_dropShadow_377_154863"/>
+            <feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_377_154863" result="shape"/>
+        </filter>
+        <filter id="euk1y2foyaxf13b63hs2k4y8" x="23" y="33" width="42" height="42" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+            <feOffset dx="-3" dy="5"/>
+            <feGaussianBlur stdDeviation="3"/>
+            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.12 0"/>
+            <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_377_154863"/>
+            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+            <feOffset dx="-1" dy="2"/>
+            <feGaussianBlur stdDeviation="1.5"/>
+            <feComposite in2="hardAlpha" operator="out"/>
+            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.08 0"/>
+            <feBlend mode="normal" in2="effect1_dropShadow_377_154863" result="effect2_dropShadow_377_154863"/>
+            <feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_377_154863" result="shape"/>
+        </filter>
+        <filter id="vgw0tvytcfgml5r8qsnv8lm1" x="33" y="39.9998" width="24" height="21.7505" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+            <feOffset dx="-2" dy="2"/>
+            <feGaussianBlur stdDeviation="2"/>
+            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.12 0"/>
+            <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_377_154863"/>
+            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+            <feOffset dx="-1" dy="1"/>
+            <feGaussianBlur stdDeviation="1"/>
+            <feComposite in2="hardAlpha" operator="out"/>
+            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.08 0"/>
+            <feBlend mode="normal" in2="effect1_dropShadow_377_154863" result="effect2_dropShadow_377_154863"/>
+            <feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_377_154863" result="shape"/>
+        </filter>
+        <linearGradient id="dwa82ymk4jm7pjg3x7sa9gma" x1="220" y1="50" x2="220" y2="88" gradientUnits="userSpaceOnUse">
+            <stop offset="0.172443" stop-color="#e8e6df"/>
+            <stop offset="1" stop-color="#c4beb6"/>
+        </linearGradient>
+        <radialGradient id="xqiek5u9j39tyzoou5rbszss" cx="220" cy="69" r="24" fx="220" fy="69" gradientUnits="userSpaceOnUse">
+            <stop offset="0.119284" stop-color="#fea4ab"/>
+            <stop offset="1" stop-color="#f6465a"/>
+        </radialGradient>
+        <linearGradient id="vfr83prytcw0mj5orezfflc4" x1="16" y1="-11" x2="3.68" y2="19.24" gradientUnits="userSpaceOnUse">
+            <stop offset="0.142431" stop-color="#3c3733" stop-opacity="0.1"/>
+            <stop offset="1" stop-color="#3c3733" stop-opacity="0.35"/>
+        </linearGradient>
+        <linearGradient id="qc53t021jbryzuj8noxp2bec" x1="244" y1="80" x2="207.014" y2="126.719" gradientUnits="userSpaceOnUse">
+            <stop offset="0.172443" stop-color="#e8e6df"/>
+            <stop offset="1" stop-color="#c4beb6"/>
+        </linearGradient>
+        <radialGradient id="p7qtultdtlopb2rfkzyd58bb" cx="24" cy="20" r="24" fx="24" fy="20" gradientUnits="userSpaceOnUse">
+            <stop offset="0.169864" stop-color="#ffa342"/>
+            <stop offset="1" stop-color="#cc670f"/>
+        </radialGradient>
+        <linearGradient id="re1f4197caw7xmn70abpv0yq" x1="40" y1="1.58333" x2="14.5697" y2="41.0064" gradientUnits="userSpaceOnUse">
+            <stop offset="0.142431" stop-color="#3c3733" stop-opacity="0.07"/>
+            <stop offset="1" stop-color="#3c3733" stop-opacity="0.2"/>
+        </linearGradient>
+        <radialGradient id="cpis3r4vmxngj14i6f6fsd5m" cx="24" cy="20" r="24" fx="24" fy="20" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#9acefe"/>
+            <stop offset="1" stop-color="#3d7deb"/>
+        </radialGradient>
+        <linearGradient id="saf8p7x4yk88i6iffroj3k42" x1="244" y1="50" x2="207.014" y2="96.7193" gradientUnits="userSpaceOnUse">
+            <stop offset="0.172443" stop-color="#e8e6df"/>
+            <stop offset="1" stop-color="#c4beb6"/>
+        </linearGradient>
+        <linearGradient id="gql7shudi1oa4q6e5gbneow2" x1="129" y1="80" x2="129" y2="118" gradientUnits="userSpaceOnUse">
+            <stop offset="0.172443" stop-color="#e8e6df"/>
+            <stop offset="1" stop-color="#c4beb6"/>
+        </linearGradient>
+        <radialGradient id="uke2t5gut8sq0byn6yrb9gst" cx="129" cy="84" r="24" fx="129" fy="84" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#9acefe"/>
+            <stop offset="1" stop-color="#3d7deb"/>
+        </radialGradient>
+        <radialGradient id="f81k6wz8hwg3onb0ntwaqjbu" cx="129" cy="84" r="24" fx="129" fy="84" gradientUnits="userSpaceOnUse">
+            <stop offset="0.169864" stop-color="#ffa342"/>
+            <stop offset="1" stop-color="#cc670f"/>
+        </radialGradient>
+        <linearGradient id="y9ntim6rwb3h04cf9iloswc6" x1="153" y1="50" x2="116.014" y2="96.7193" gradientUnits="userSpaceOnUse">
+            <stop offset="0.172443" stop-color="#e8e6df"/>
+            <stop offset="1" stop-color="#c4beb6"/>
+        </linearGradient>
+        <linearGradient id="n3pmqp693dr68rdtwzhrkkgs" x1="0" y1="-15" x2="0" y2="15" gradientUnits="userSpaceOnUse">
+            <stop offset="0.169864" stop-color="#ffa342"/>
+            <stop offset="1" stop-color="#cc670f"/>
+        </linearGradient>
+        <linearGradient id="aoxvt0j206oq5cfkzlnkvia0" x1="0" y1="-15" x2="0" y2="15" gradientUnits="userSpaceOnUse">
+            <stop offset="0.119284" stop-color="#fea4ab"/>
+            <stop offset="1" stop-color="#f6465a"/>
+        </linearGradient>
+        <linearGradient id="l7s1l39zmv12pi9dxkytjwee" x1="0" y1="-15" x2="0" y2="15" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#9acefe"/>
+            <stop offset="1" stop-color="#3d7deb"/>
+        </linearGradient>
+    </defs>
+</svg>
+

@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="464px" height="331px" viewBox="0 0 464 331" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 51.3 (57544) - http://www.bohemiancoding.com/sketch -->
+    <title>Artboard Copy</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <rect id="path-1" x="-23" y="-50" width="545" height="433"></rect>
+        <filter x="-2.5%" y="-3.1%" width="105.0%" height="106.2%" filterUnits="objectBoundingBox" id="filter-2">
+            <feOffset dx="0" dy="0" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="4.5" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.383803216 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="Artboard-Copy" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Rectangle-6" fill-rule="nonzero">
+            <use fill="black" fill-opacity="1" filter="url(#filter-2)" xlink:href="#path-1"></use>
+            <use fill="#FFFFFF" xlink:href="#path-1"></use>
+        </g>
+        <path d="M279.408482,28.5 L461.591518,28.5" id="Line-2" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+        <path d="M279.408482,53.5 L461.591518,53.5" id="Line-2-Copy" stroke="#DADADA" stroke-linecap="square" stroke-dasharray="3,3" fill-rule="nonzero"></path>
+        <path d="M279.408482,103.5 L461.591518,103.5" id="Line-2-Copy-3" stroke="#DADADA" stroke-linecap="square" stroke-dasharray="3,3" fill-rule="nonzero"></path>
+        <path d="M279.408482,78.5 L461.591518,78.5" id="Line-2-Copy-2" stroke="#DADADA" stroke-linecap="square" stroke-dasharray="3,3" fill-rule="nonzero"></path>
+        <path d="M280.408482,128.5 L462.591518,128.5" id="Line-2-Copy-4" stroke="#DADADA" stroke-linecap="square" stroke-dasharray="3,3" fill-rule="nonzero"></path>
+        <path d="M324.5,3.46992481 L324.5,127.530075" id="Line-3" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+        <path d="M370.5,3.46992481 L370.5,127.530075" id="Line-3-Copy" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+        <path d="M415.5,3.46992481 L415.5,127.530075" id="Line-3-Copy-2" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+        <rect id="Rectangle-5" fill="#7F7D7F" fill-rule="nonzero" opacity="0.2" x="279" y="3" width="91" height="125"></rect>
+        <rect id="Rectangle-5-Copy-6" fill="#7F7D7F" fill-rule="nonzero" opacity="0.2" x="3" y="115" width="14" height="16"></rect>
+        <rect id="Rectangle-5-Copy" fill="#488E50" fill-rule="nonzero" opacity="0.2" x="370" y="28" width="45" height="101"></rect>
+        <rect id="Rectangle-5-Copy-7" fill="#488E50" fill-rule="nonzero" opacity="0.2" x="3" y="167" width="14" height="16"></rect>
+        <rect id="Rectangle-5-Copy-2" fill="#0078D4" fill-rule="nonzero" opacity="0.2" x="415" y="28" width="47" height="101"></rect>
+        <rect id="Rectangle-5-Copy-8" fill="#0078D4" fill-rule="nonzero" opacity="0.2" x="3" y="263" width="14" height="16"></rect>
+        <text id="PO" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="292" y="21">PO</tspan>
+        </text>
+        <text id="#1" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="292" y="45">#1</tspan>
+        </text>
+        <text id="Vendor" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="328" y="21">Vendor</tspan>
+        </text>
+        <text id="A" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="344" y="45">A</tspan>
+        </text>
+        <text id="1" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="436" y="45">1</tspan>
+        </text>
+        <text id="Fruit" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="382" y="21">Fruit</tspan>
+        </text>
+        <text id="Amount" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="418" y="21">Amount</tspan>
+        </text>
+        <text id="Apple" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="378" y="45">Apple</tspan>
+        </text>
+        <text id="#1" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="292" y="71">#1</tspan>
+        </text>
+        <text id="A" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="344" y="71">A</tspan>
+        </text>
+        <text id="3" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="436" y="71">3</tspan>
+        </text>
+        <text id="Pear" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="383" y="71">Pear</tspan>
+        </text>
+        <text id="#2" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="292" y="96">#2</tspan>
+        </text>
+        <text id="#2" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="292" y="120">#2</tspan>
+        </text>
+        <text id="B" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="344" y="96">B</tspan>
+        </text>
+        <text id="2" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="436" y="96">2</tspan>
+        </text>
+        <text id="B-Copy-5" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="344" y="120">B</tspan>
+        </text>
+        <text id="4" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="436" y="120">4</tspan>
+        </text>
+        <text id="Apple" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="378" y="96">Apple</tspan>
+        </text>
+        <text id="Pear" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="383" y="120">Pear</tspan>
+        </text>
+        <path id="Line-4" d="M266,42.25 L257,37.75 L257,46.75 L266,42.25 Z M241.5,42.75 L257.5,42.75 L258,42.75 L258,41.75 L257.5,41.75 L241.5,41.75 L241,41.75 L241,42.75 L241.5,42.75 Z" fill="#4A4A4A" fill-rule="nonzero"></path>
+        <text id="unGroup-by" font-family="SegoeUI-Bold, Segoe UI" font-size="10" font-weight="bold" fill="#3C3B3D">
+            <tspan x="20" y="127">UNGROUP BY</tspan>
+        </text>
+        <text id="UnPivot-key" font-family="SegoeUI-Bold, Segoe UI" font-size="10" font-weight="bold" fill="#3C3B3D">
+            <tspan x="20" y="179">UNPIVOT KEY</tspan>
+        </text>
+        <text id="Pivot-columns" font-family="SegoeUI-Bold, Segoe UI" font-size="10" font-weight="bold" fill="#3C3B3D">
+            <tspan x="20" y="275">PIVOT COLUMNS</tspan>
+        </text>
+        <text id="Column:-PO,-Vendor" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="3" y="147">Column: PO, Vendor</tspan>
+        </text>
+        <text id="Unpivot-column-name:" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="3" y="199">Unpivot column name: Fruit</tspan>
+        </text>
+        <text id="Unpivot-column-type:" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="3" y="219">Unpivot column type: string</tspan>
+        </text>
+        <text id="Option:-Pick-column" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="3" y="239">Option: Pick column names as values</tspan>
+        </text>
+        <text id="Column-arrangement:" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="3" y="300">Column arrangement: Normal</tspan>
+        </text>
+        <text id="Column:-Amount,-Type" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="3" y="323">Column: Amount, Type: int </tspan>
+        </text>
+        <text id="After-Unpivot-transf" font-family="SegoeUI-SemilightItalic, Segoe UI" font-size="12" font-style="italic" font-weight="300" fill="#7F7D7F">
+            <tspan x="294" y="144">After Unpivot transformation</tspan>
+        </text>
+        <rect id="Rectangle-5-Copy-3" fill="#7F7D7F" fill-rule="nonzero" opacity="0.2" x="3" y="3" width="96" height="75"></rect>
+        <rect id="Rectangle-5-Copy-4" fill="#488E50" fill-rule="nonzero" opacity="0.2" x="99" y="3" width="105" height="25"></rect>
+        <rect id="Rectangle-5-Copy-5" fill="#0078D4" fill-rule="nonzero" opacity="0.2" x="99" y="28" width="105" height="50"></rect>
+        <path d="M3.38482687,27.5 L203.591463,27.5" id="Line-2-Copy-5" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+        <path d="M3.44866071,78.5 L203.551339,78.5" id="Line-2-Copy-7" stroke="#DADADA" stroke-linecap="square" stroke-dasharray="3,3" fill-rule="nonzero"></path>
+        <path d="M45.25,3.28195489 L45.25,77.7180451" id="Line-3-Copy-6" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+        <path d="M98.5,3.28195489 L98.5,77.7180451" id="Line-3-Copy-8" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+        <path d="M151.25,3.28195489 L151.25,77.7180451" id="Line-3-Copy-9" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+        <path d="M3.44866071,52.5 L203.551339,52.5" id="Line-2-Copy-6" stroke="#ACABA9" stroke-linecap="square" stroke-dasharray="3,3" fill-rule="nonzero"></path>
+        <text id="PO" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="17" y="21">PO</tspan>
+        </text>
+        <text id="#1" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="17" y="45">#1</tspan>
+        </text>
+        <text id="Vendor" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="53" y="21">Vendor</tspan>
+        </text>
+        <text id="A" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="69" y="45">A</tspan>
+        </text>
+        <text id="Apple" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="108" y="21">Apple</tspan>
+        </text>
+        <text id="Pear" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="171" y="21">Pear</tspan>
+        </text>
+        <text id="1" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="121" y="45">1</tspan>
+        </text>
+        <text id="3" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="179" y="45">3</tspan>
+        </text>
+        <text id="#2" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="17" y="69">#2</tspan>
+        </text>
+        <text id="B" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="69" y="69">B</tspan>
+        </text>
+        <text id="2" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="121" y="69">2</tspan>
+        </text>
+        <text id="4" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+            <tspan x="179" y="69">4</tspan>
+        </text>
+        <text id="Before-Unpivot-trans" font-family="SegoeUI-SemilightItalic, Segoe UI" font-size="12" font-style="italic" font-weight="300" fill="#7F7D7F">
+            <tspan x="23.1025391" y="92">Before Unpivot transformation</tspan>
+        </text>
+    </g>
+</svg>

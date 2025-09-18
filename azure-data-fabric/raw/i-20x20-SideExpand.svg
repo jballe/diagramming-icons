@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 51.3 (57544) - http://www.bohemiancoding.com/sketch -->
+    <title>E-Icons/Windows/i-20x20-SideExpand</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <path d="M6.67061812,14 L6,13.2347826 L8.80440305,10 L6,6.76521739 L6.67061812,6 L10.2066046,10 L6.67061812,14 Z M10.4640135,14 L9.79339543,13.2347826 L12.5977985,10 L9.79339543,6.76521739 L10.4640135,6 L14,10 L10.4640135,14 Z" id="path-1"></path>
+    </defs>
+    <g id="E-Icons/Windows/i-20x20-SideExpand" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <mask id="mask-2" fill="white">
+            <use xlink:href="#path-1"></use>
+        </mask>
+        <use id="Mask" fill="#000000" xlink:href="#path-1"></use>
+        <g id="palette/Text-link1" mask="url(#mask-2)" fill="#000000">
+            <g id="Fill">
+                <polygon points="0 20 20 20 20 0 0 0"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

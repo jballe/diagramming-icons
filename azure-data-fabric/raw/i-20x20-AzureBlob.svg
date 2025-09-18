@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 45.2 (43514) - http://www.bohemiancoding.com/sketch -->
+    <title>i-20x20-AzureBlob</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="Symbols" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="i-20x20-AzureBlob" fill-rule="nonzero">
+            <path d="M2,16.056 C2,16.376 2.256,16.664 2.576,16.664 L17.392,16.664 C17.712,16.664 18,16.408 18,16.056 L18,5.464 L2,5.464 L2,16.056 Z" id="Shape" fill="#A0A1A2"></path>
+            <path d="M17.392,3 L2.576,3 C2.256,3 2,3.288 2,3.608 L2,5.432 L18,5.432 L18,3.608 C18,3.288 17.744,3 17.392,3" id="Shape" fill="#7A7A7A"></path>
+            <rect id="Rectangle-path" fill="#0072C6" x="3.184" y="6.552" width="6.528" height="4.16"></rect>
+            <rect id="Rectangle-path" fill="#0072C6" x="3.184" y="11.288" width="6.528" height="4.16"></rect>
+            <rect id="Rectangle-path" fill="#FFFFFF" x="10.288" y="6.552" width="6.496" height="4.16"></rect>
+            <rect id="Rectangle-path" fill="#0072C6" x="10.288" y="11.288" width="6.496" height="4.16"></rect>
+            <path d="M2.64,3 C2.288,3 2,3.288 2,3.64 L2,5.976 L2,7.032 L2,15.992 C2,16.344 2.288,16.632 2.64,16.632 L3.344,16.632 L15.952,3 L2.64,3 Z" id="Shape" fill="#FFFFFF" opacity="0.2"></path>
+        </g>
+    </g>
+</svg>
+

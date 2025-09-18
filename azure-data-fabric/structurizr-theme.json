@@ -1,0 +1,48 @@
+{
+    "name": "Azure Data Fabric icons",
+    "description": "This theme includes element styles with icons for various Azure Data Fabric related elements",
+
+    "elements": [
+        {
+            "tag": "Azure Data Fabric - Pipeline",
+            "icon": "raw/i_execute_pipeline_16x16.svg"
+        },
+        {
+            "tag": "Azure Data Fabric - Dataflow",
+            "icon": "raw/i_data_flow_16x16.svg"
+        },
+        {
+            "tag": "Azure Data Fabric - Dataset",
+            "icon": "raw/i_datasetnew_blue_16x16.svg"
+        },
+        {
+            "tag": "Microsoft Dynamics 365",
+            "icon": "raw/i-100x100-dynamics_365.svg"
+        },
+        {
+            "tag": "Microsoft Dynamics AX",
+            "icon": "raw/i-100x100-dynamics_AX.svg"
+        },
+        {
+            "tag": "Microsoft Dynamics CRM",
+            "icon": "raw/i-100x100-dynamics_crm.svg"
+        },
+        {
+            "tag": "SAP",
+            "icon": "raw/i-100x100-Sap.svg"
+        },
+        {
+            "tag": "OData",
+            "icon": "raw/i-100x100-OData.svg"
+        },
+        {
+            "tag": "Microsoft Power BI",
+            "icon": "raw/i-100x100-powerbi.svg"
+        },
+        {
+            "tag": "Microsoft Office 365",
+            "icon": "raw/i-100x100-o365.svg"
+        }
+
+    ]
+}

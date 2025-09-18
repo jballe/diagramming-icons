@@ -1,0 +1,15 @@
+{
+    "name": "Vendors",
+    "description": "This theme includes element styles with icons for various vendors",
+
+    "elements": [
+        {
+            "tag": "SendGrid",
+            "icon": "sendgrid.png"
+        },
+        {
+            "tag": "Algolia",
+            "icon": "algolia.png"
+        }
+    ]
+}

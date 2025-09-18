@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="28px" height="20px" viewBox="0 0 28 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 45.2 (43514) - http://www.bohemiancoding.com/sketch -->
+    <title>i-28x20-AddOutput</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="Symbols" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="i-28x20-AddOutput">
+            <path d="M9,2 C4.582,2 1,5.582 1,10 C1,14.418 4.582,18 9,18 C13.419,18 17,14.418 17,10 C17,5.582 13.419,2 9,2 M9,3 C12.859,3 16,6.14 16,10 C16,13.86 12.859,17 9,17 C5.141,17 2,13.86 2,10 C2,6.14 5.141,3 9,3" id="Fill-64-Copy" fill="#5A6474"></path>
+            <polygon id="Fill-65-Copy" fill="#0295C7" points="17.892 14.05 20.23 11.827 14 11.827 14 8.525 20.23 8.525 17.892 6.302 20.323 4 26.841 10.176 20.323 16.352"></polygon>
+            <path d="M20.072,3 L19.041,3.977 L17.7,5.247 L16.551,6.333 L17.698,7.423 L18.102,7.807 L14.5,7.807 L13,7.807 L13,9.307 L13,11.111 L13,12.611 L14.5,12.611 L18.102,12.611 L17.698,12.995 L16.551,14.085 L17.7,15.171 L19.041,16.441 L20.072,17.418 L21.103,16.441 L26.531,11.298 L27.68,10.209 L26.531,9.12 L21.103,3.977 L20.072,3 Z M20.072,5.066 L25.5,10.209 L20.072,15.352 L18.731,14.082 L21.856,11.111 L14.5,11.111 L14.5,9.307 L21.856,9.307 L18.731,6.336 L20.072,5.066 Z" id="Fill-66-Copy" fill="#E8F2F5"></path>
+            <polygon id="Stroke-68-Copy" fill="#5A6474" fill-rule="nonzero" points="8.4464 9.4464 8.4464 6 9.5536 6 9.5536 9.4464 13 9.4464 13 10.5536 9.5536 10.5536 9.5536 14 8.4464 14 8.4464 10.5536 5 10.5536 5 9.4464"></polygon>
+        </g>
+    </g>
+</svg>

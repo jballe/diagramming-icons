@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="513px" height="355px" viewBox="0 0 513 355" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 51.3 (57544) - http://www.bohemiancoding.com/sketch -->
+    <title>Pivot guide</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="Pivot-guide" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Group" transform="translate(3.000000, 3.000000)">
+            <path d="M0.470982143,25.5 L210.529018,25.5" id="Line-2-Copy-3" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+            <path d="M261.470982,25.5 L506.5,25.5" id="Line-2-Copy-8" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+            <path d="M0.470982143,50.5 L210.529018,50.5" id="Line-2-Copy-4" stroke="#DADADA" stroke-linecap="square" stroke-dasharray="3,3" fill-rule="nonzero"></path>
+            <path d="M261.546875,50.5 L505.453125,50.5" id="Line-2-Copy-9" stroke="#DADADA" stroke-linecap="square" stroke-dasharray="3,3" fill-rule="nonzero"></path>
+            <path d="M0.470982143,75.5 L210.529018,75.5" id="Line-2-Copy-10" stroke="#DADADA" stroke-linecap="square" stroke-dasharray="3,3" fill-rule="nonzero"></path>
+            <path d="M261.546875,75.5 L505.453125,75.5" id="Line-2-Copy-11" stroke="#DADADA" stroke-linecap="square" stroke-dasharray="3,3" fill-rule="nonzero"></path>
+            <path d="M35.5,0.281954887 L35.5,74.7180451" id="Line-3-Copy-13" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+            <path d="M296.5,0.281954887 L296.5,74.7180451" id="Line-3-Copy-14" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+            <path d="M70.5,0.281954887 L70.5,74.7180451" id="Line-3-Copy-15" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+            <path d="M331.5,0.281954887 L331.5,74.7180451" id="Line-3-Copy-16" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+            <path d="M105.5,0.281954887 L105.5,74.7180451" id="Line-3-Copy-17" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+            <path d="M366.5,0.281954887 L366.5,74.7180451" id="Line-3-Copy-18" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+            <path d="M140.5,0.281954887 L140.5,74.7180451" id="Line-3-Copy-19" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+            <path d="M401.5,0.281954887 L401.5,74.7180451" id="Line-3-Copy-20" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+            <path d="M175.5,0.281954887 L175.5,74.7180451" id="Line-3-Copy-21" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+            <path d="M436.5,0.281954887 L436.5,74.7180451" id="Line-3-Copy-22" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+            <path d="M210.5,0.281954887 L210.5,74.7180451" id="Line-3-Copy-23" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+            <path d="M471.5,0.281954887 L471.5,74.7180451" id="Line-3-Copy-24" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+            <path d="M506.5,0.281954887 L506.5,74.7180451" id="Line-3-Copy-25" stroke="#979797" stroke-linecap="square" fill-rule="nonzero"></path>
+            <rect id="Rectangle-5-Copy-9" fill="#7F7D7F" fill-rule="nonzero" opacity="0.2" x="0" y="0" width="106" height="75"></rect>
+            <rect id="Rectangle-5-Copy-11" fill="#7F7D7F" fill-rule="nonzero" opacity="0.2" x="261" y="0" width="106" height="75"></rect>
+            <rect id="Rectangle-5-Copy-12" fill="#488E50" fill-rule="nonzero" opacity="0.2" x="105" y="25" width="35" height="50"></rect>
+            <rect id="Rectangle-5-Copy-14" fill="#488E50" fill-rule="nonzero" opacity="0.2" x="366" y="0" width="140" height="25"></rect>
+            <rect id="Rectangle-5-Copy-15" fill="#0078D4" fill-rule="nonzero" opacity="0.2" x="140" y="25" width="70" height="50"></rect>
+            <rect id="Rectangle-5-Copy-17" fill="#0078D4" fill-rule="nonzero" opacity="0.2" x="367" y="25" width="140" height="50"></rect>
+            <text id="A-Copy-2" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+                <tspan x="13" y="18">A</tspan>
+            </text>
+            <text id="A-Copy-3" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+                <tspan x="275" y="18">A</tspan>
+            </text>
+            <text id="B-Copy-2" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+                <tspan x="49" y="18">B</tspan>
+            </text>
+            <text id="B-Copy-3" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+                <tspan x="311" y="18">B</tspan>
+            </text>
+            <text id="C-Copy-2" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+                <tspan x="84" y="18">C</tspan>
+            </text>
+            <text id="C-Copy-3" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+                <tspan x="346" y="18">C</tspan>
+            </text>
+            <text id="D-Copy" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+                <tspan x="119" y="18">D</tspan>
+            </text>
+            <text id="E-Copy" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+                <tspan x="154" y="18">E</tspan>
+            </text>
+            <text id="F-Copy" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+                <tspan x="189" y="18">F</tspan>
+            </text>
+            <text id="1-copy" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+                <tspan x="120" y="42">1</tspan>
+            </text>
+            <text id="2-copy" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+                <tspan x="120" y="67">2</tspan>
+            </text>
+            <text id="1_e" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+                <tspan x="375" y="18">1_e</tspan>
+            </text>
+            <text id="1_f" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+                <tspan x="411" y="18">1_f</tspan>
+            </text>
+            <text id="2_e" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+                <tspan x="446" y="18">2_e</tspan>
+            </text>
+            <text id="2_f" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+                <tspan x="482" y="18">2_f</tspan>
+            </text>
+            <path id="Line-4-Copy" d="M248,39.25 L239,34.75 L239,43.75 L248,39.25 Z M223.5,39.75 L239.5,39.75 L240,39.75 L240,38.75 L239.5,38.75 L223.5,38.75 L223,38.75 L223,39.75 L223.5,39.75 Z" fill="#4A4A4A" fill-rule="nonzero"></path>
+            <g id="Group-9" transform="translate(0.000000, 109.000000)">
+                <rect id="Rectangle-5-Copy-10" fill="#7F7D7F" fill-rule="nonzero" opacity="0.2" x="0" y="0" width="14" height="16"></rect>
+                <text id="Group-by-Copy" font-family="SegoeUI-Bold, Segoe UI" font-size="10" font-weight="bold" fill="#3C3B3D">
+                    <tspan x="17" y="12">GROUP BY</tspan>
+                </text>
+                <text id="Column:-A,-B,-C-Copy" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+                    <tspan x="0" y="32">Column: A, B, C</tspan>
+                </text>
+            </g>
+            <g id="Group-7" transform="translate(0.000000, 162.000000)">
+                <rect id="Rectangle-5-Copy-13" fill="#488E50" fill-rule="nonzero" opacity="0.2" x="0" y="0" width="14" height="16"></rect>
+                <text id="Pivot-key-Copy" font-family="SegoeUI-Bold, Segoe UI" font-size="10" font-weight="bold" fill="#3C3B3D">
+                    <tspan x="17" y="12">PIVOT KEY</tspan>
+                </text>
+                <text id="Pivot-column:-D-Copy" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+                    <tspan x="0" y="32">Pivot column: D</tspan>
+                </text>
+            </g>
+            <g id="Group-8" transform="translate(0.000000, 215.000000)">
+                <rect id="Rectangle-5-Copy-16" fill="#0078D4" fill-rule="nonzero" opacity="0.2" x="0" y="0" width="14" height="16"></rect>
+                <text id="Pivot-columns-Copy" font-family="SegoeUI-Bold, Segoe UI" font-size="10" font-weight="bold" fill="#3C3B3D">
+                    <tspan x="17" y="12">PIVOT COLUMNS</tspan>
+                </text>
+                <text id="Column-name-pattern:-Copy" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+                    <tspan x="0" y="32">Column name pattern: </tspan>
+                </text>
+                <text id="Column-arrangement:-Copy" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+                    <tspan x="0" y="52">Column arrangement: Normal</tspan>
+                </text>
+                <text id="Pivot-Function:-firs" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+                    <tspan x="0" y="72">Pivot Function:  first(E)</tspan>
+                </text>
+                <text id="Column-prefix:-e" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+                    <tspan x="0" y="92">Column prefix:  e</tspan>
+                </text>
+                <text id="Column-prefix:-f" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+                    <tspan x="0" y="132">Column prefix:  f</tspan>
+                </text>
+                <text id="Pivot-Function:-firs" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal" fill="#3C3B3D">
+                    <tspan x="0" y="112">Pivot Function: first(F) </tspan>
+                </text>
+                <text id="{Pivot-key-value}_{P-Copy" font-family="SegoeUI, Segoe UI" font-size="12" font-weight="normal">
+                    <tspan x="124" y="32" fill="#4A4A4A">{Pivot key value}</tspan>
+                    <tspan x="210.162109" y="32" fill="#7F7D7F">_</tspan>
+                    <tspan x="215.142578" y="32" fill="#4A4A4A">{Pivot Column} </tspan>
+                </text>
+            </g>
+            <text id="Before-pivot-transfo-Copy" font-family="SegoeUI-SemilightItalic, Segoe UI" font-size="12" font-style="italic" font-weight="300" fill="#7F7D7F">
+                <tspan x="35" y="88">Before pivot transformation</tspan>
+            </text>
+            <text id="After-pivot-transfor-Copy" font-family="SegoeUI-SemilightItalic, Segoe UI" font-size="12" font-style="italic" font-weight="300" fill="#7F7D7F">
+                <tspan x="319.124023" y="88">After pivot transformation</tspan>
+            </text>
+        </g>
+    </g>
+</svg>
